@@ -1,3 +1,13 @@
+import pyfiglet
+import random
+from colorama import init, Fore, Back, Style
+from rich.console import Console
+init()
+titulo = pyfiglet.figlet_format("Daniel")
+print(Fore.CYAN + titulo + Style.RESET_ALL)
+print(Fore.GREEN + "Texto en color green")
+
+
 # Importa la función obtener_conexion desde el archivo conexion.py
 from conexion import obtener_conexion
 
